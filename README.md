@@ -226,6 +226,15 @@ Now submit the pull request.
 
 Soon I'll be merging all your changes into the main branch of this project. You will get a notification email once the changes have been merged.
 
+## Troubleshooting
+
+If you run into issues while completing these steps, here are some quick fixes:
+
+- **Forking a repository:** Make sure you are signed in to GitHub, then click the **Fork** button in the top-right corner. If you have already forked this repository before, sync your existing fork instead of creating a new one.
+- **Cloning the fork locally:** Verify that you copied the clone URL from your own fork (`https://github.com/<your-username>/first-contributions.git`) rather than the original repository. If authentication fails, check your internet connection and your HTTPS credentials or SSH key setup.
+- **Creating a new branch:** Make sure you are inside the cloned repository directory (`cd first-contributions`). If `git switch -c branch-name` is not supported on an older version of Git, use `git checkout -b branch-name` instead.
+- **Submitting a pull request:** Ensure you have pushed your new branch to your fork (`git push origin <branch-name>`) first, then go to your fork on GitHub and click the **Compare & pull request** button.
+
 ## Where to go from here?
 
 Congrats! You just completed the standard _fork -> clone -> edit -> pull request_ workflow that you'll often encounter as a contributor!
